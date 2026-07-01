@@ -11,7 +11,7 @@
 
 ---
 
-## 🚀 The TL;DR
+## 🚀 About Me
 I am an **AI/ML Engineer** who thrives at the bleeding edge of AI research and systems engineering. I specialize in designing stateful orchestration graphs, implementing distributed Model Context Protocols (MCP), and building highly scalable RAG architectures. 
 
 > **My Philosophy:** *Technology moves fast, and I move with it. I treat every project as a stepping stone, prioritizing continuous learning, rapid adaptation, and expanding my technical depth from hardware-level acceleration to cloud-scale orchestration.*
